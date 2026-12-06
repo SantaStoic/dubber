@@ -1,0 +1,10 @@
+node_modules/
+.next/
+__pycache__/
+.venv/
+.env
+data/
+work/
+*.wav
+*.mp4
+*.mov
